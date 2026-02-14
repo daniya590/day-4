@@ -1,0 +1,11 @@
+.container{
+      display: flex;
+      background-color: blanchedalmond;
+}
+
+.item{
+    background-color: brown;
+    padding: 20px;
+    margin: 10px;
+    color: white;
+}
